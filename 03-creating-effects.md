@@ -7,4 +7,6 @@ This page will help you get started on making effects in [Blockbench](https://bl
 ---
 
 ## Blockbench Setup
-First Download the PlayerModel from the repository 
+First Download the PlayerModel from the repository **player.bbmodel** 
+then you can animate the player model freely 
+
