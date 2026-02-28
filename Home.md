@@ -5,7 +5,7 @@
 ---
 
 ## Table of Contents
-1. [Getting Started](./01-getting-started.md)
+1. [Getting Started](./01-getting-started)
 2. [Configuration](./02-configuration.md)
 3. [Creating Effects](./03-creating-effects.md)
 4. [Animation Reference](./04-animation-reference.md)
