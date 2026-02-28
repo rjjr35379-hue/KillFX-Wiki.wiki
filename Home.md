@@ -9,7 +9,7 @@
 2. [Configuration](./02-configuration)
 3. [Creating Effects](./03-creating-effects)
 5. [Model Capabilities and Limits](./05-capabilities)
-6. [Troubleshooting](./06-troubleshooting)
+6. [Reporting issues or suggestions](./06-issuesAndSuggestions)
 
 ---
 
