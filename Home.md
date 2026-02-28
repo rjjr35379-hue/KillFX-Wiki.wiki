@@ -25,6 +25,6 @@ client side only no external mods for the server needed
 ## How It Works
 when the player dies the manager detects deathtime then spawns the active kill effect at the death pos hides the player vanilla entity via mixin then it renders the bbmodel it applies bone hierarchy transforms and For faces on texture slot named "player" swaps it into the victims skin then when you respawn you reappear again
 
-# 1 — Getting Started
+
 
 
