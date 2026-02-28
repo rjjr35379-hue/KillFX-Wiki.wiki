@@ -8,7 +8,6 @@
 1. [Getting Started](./01-getting-started)
 2. [Configuration](./02-configuration)
 3. [Creating Effects](./03-creating-effects)
-4. [Animation Reference](./04-animation-reference)
 5. [Model Capabilities and Limits](./05-capabilities)
 6. [Troubleshooting](./06-troubleshooting)
 
