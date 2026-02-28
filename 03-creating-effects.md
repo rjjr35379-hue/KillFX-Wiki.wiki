@@ -25,7 +25,7 @@ To make killFx replace your texture with the killed player's real skin at the ti
 ---
 
 ## If you don't know blockbench yet i suggest you watch these videos
-1. You can start by watching this playlist [BlockBench Tutorial Series](https://youtube.com/playlist?list=PL3I2uYoxoWUXKTx9ndMQgcaoYBO3_GhLc&si=CNqkDu0mpwV9o6b6) **By ArtsByKev**
+1. You can start by watching this playlist [BlockBench Tutorial Series](https://youtube.com/playlist?list=PLvULVkjBtg2SezfUA8kHcPUGpxIS26uJR&si=bQcmHMJZVIABMTii) **By ArtsByKev**
 
 
 
