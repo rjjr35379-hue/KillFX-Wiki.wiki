@@ -6,11 +6,11 @@
 
 ## Table of Contents
 1. [Getting Started](./01-getting-started)
-2. [Configuration](./02-configuration.md)
-3. [Creating Effects](./03-creating-effects.md)
-4. [Animation Reference](./04-animation-reference.md)
-5. [Model Capabilities and Limits](./05-capabilities.md)
-6. [Troubleshooting](./06-troubleshooting.md)
+2. [Configuration](./02-configuration)
+3. [Creating Effects](./03-creating-effects)
+4. [Animation Reference](./04-animation-reference)
+5. [Model Capabilities and Limits](./05-capabilities)
+6. [Troubleshooting](./06-troubleshooting)
 
 ---
 
