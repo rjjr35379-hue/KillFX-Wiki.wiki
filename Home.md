@@ -10,6 +10,7 @@
 3. [Creating Effects](./03-creating-effects)
 5. [Model Capabilities and Limits](./05-capabilities)
 6. [Reporting issues or suggestions](./06-issuesAndSuggestions)
+7. [Where To Obtain Effect](./06-obtainingeffects)
 
 ---
 
